@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ON Argentina — Promociones</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/promociones.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Ir al inicio">
+        <img class="brand-logo" src="assets/on%20running%20logo.webp" alt="ON Running" />
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="promociones.html" class="active" aria-current="page">Promociones</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner / Promo visual -->
+    <section class="section promo">
+      <div class="container">
+        <div class="promo-banner">
+          <figure class="img-frame img-21x9">
+            <img src="assets/zapatillas-on-5-RF.webp" alt="Lanzamiento ON Argentina" />
+          </figure>
+          <div class="promo-copy">
+            <h2>10% OFF — Lanzamiento Argentina</h2>
+            <p class="muted">Válido en modelos seleccionados.</p>
+            <a class="btn btn-light" href="#calculadoras">Calcular ahorro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculadoras -->
+    <section id="calculadoras" class="section">
+      <div class="container">
+        <h2 class="section-title">Calculá tus ahorros</h2>
+        <p class="muted">Elegí un producto, indicá la cantidad y mirá cómo se aplica cada promo.</p>
+
+        <div class="grid cards-3">
+          <!-- Promo A: 50% en el segundo -->
+          <article class="card">
+            <div class="card-body">
+              <h3>Promo A · 50% en el segundo</h3>
+              <p class="muted">Por cada par (2 unidades) el segundo tiene 50% OFF.</p>
+              <form class="form" id="form-50-2">
+                <label>
+                  <span>Producto</span>
+                  <select id="p50-product"></select>
+                </label>
+                <label>
+                  <span>Cantidad</span>
+                  <input id="p50-qty" type="number" min="1" step="1" value="2" required>
+                </label>
+                <div class="actions">
+                  <button type="button" class="btn btn-sm" data-action="calc-50">Calcular</button>
+                  <button type="reset" class="btn btn-sm btn-light" data-action="reset-50">Limpiar</button>
+                </div>
+              </form>
+              <div class="result" id="p50-result" aria-live="polite"></div>
+            </div>
+          </article>
+
+          <!-- Promo B: 3x2 -->
+          <article class="card">
+            <div class="card-body">
+              <h3>Promo B · 3x2</h3>
+              <p class="muted">Llevás 3, pagás 2. Aplica por cada trío.</p>
+              <form class="form" id="form-3x2">
+                <label>
+                  <span>Producto</span>
+                  <select id="p3x2-product"></select>
+                </label>
+                <label>
+                  <span>Cantidad</span>
+                  <input id="p3x2-qty" type="number" min="1" step="1" value="3" required>
+                </label>
+                <div class="actions">
+                  <button type="button" class="btn btn-sm" data-action="calc-3x2">Calcular</button>
+                  <button type="reset" class="btn btn-sm btn-light" data-action="reset-3x2">Limpiar</button>
+                </div>
+              </form>
+              <div class="result" id="p3x2-result" aria-live="polite"></div>
+            </div>
+          </article>
+
+          <!-- Promo C: 10% desde $30.000 (carrito simple) -->
+          <article class="card">
+            <div class="card-body">
+              <h3>Promo C · 10% desde $30.000</h3>
+              <p class="muted">Si tu subtotal supera $30.000, tenés 10% OFF.</p>
+              <form class="form" id="form-10">
+                <div id="cart-rows"></div>
+                <div class="actions">
+                  <button type="button" class="btn btn-sm btn-light" data-action="add-row">+ Agregar ítem</button>
+                  <button type="button" class="btn btn-sm" data-action="calc-10">Calcular</button>
+                  <button type="reset" class="btn btn-sm btn-light" data-action="reset-10">Limpiar</button>
+                </div>
+              </form>
+              <div class="result" id="p10-result" aria-live="polite"></div>
+            </div>
+          </article>
+        </div>
+
+        <details class="mt-2">
+          <summary>Términos y consideraciones</summary>
+          <ul>
+            <li>Las promos por cantidad (50% en el segundo y 3x2) aplican por grupos completos.</li>
+            <li>El 10% OFF se calcula sobre el subtotal si supera $30.000.</li>
+            <li>Los precios usados son de la página de productos y pueden variar sin previo aviso.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© ON Argentina</span>
+      <nav class="nav footer-nav" aria-label="Secundario">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="promociones.html">Promos</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
